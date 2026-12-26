@@ -2,6 +2,8 @@
 
 Technische Projektunterlagen zur Bewerbung als Entwicklungsingenieur / Konstrukteur. Die PDFs können direkt im Browser geöffnet werden.
 
+[**Gesamtes Portfolio als PDF öffnen (GitHub Pages)**](https://nghia-nick-tran.github.io/portfolio/portfolio.pdf)
+
 ## Technische Dokumentation
 
 - [Hub-Rollenbahnsystem – Technische Zeichnung](pdf/01-hub-rollenbahnsystem.pdf)
